@@ -1,5 +1,5 @@
 bot:
-  inspection: hint-grayskull
+  inspection: hint
 build_platform:
   linux_ppc64le: linux_64
 conda_build:
