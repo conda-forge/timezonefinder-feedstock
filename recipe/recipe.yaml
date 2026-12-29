@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: timezonefinder
-  version: "9.2.0"
+  version: "9.3.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/timezonefinder-${{ version }}.tar.gz
-  sha256: 19ce50b725890008c3b4cff3cea36bc723b717251b3186510b2f0be7e0466682
+  sha256: bc91c9d687541fddae8cc6953c8ec1b01a33ab61e17a923de59643bb89ae3bfa
 
 build:
   script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
